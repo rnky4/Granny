@@ -1,0 +1,6 @@
+{
+  "name": "The Attic of Granny",
+  "description": "A 3D first-person survival horror escape game built with Three.js and free CC0 3D models. Explore the creaking Victorian manor, evade Granny by sound and sight, unlock the barred front exit, and survive five nights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

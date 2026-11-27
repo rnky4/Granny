@@ -1,0 +1,12 @@
+{
+	"appId": "com.rnky4.granny3d",
+	"appName": "The Attic of Granny",
+	"webDir": "dist",
+	"android": {
+		"backgroundColor": "#08070a",
+		"allowMixedContent": false
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}
